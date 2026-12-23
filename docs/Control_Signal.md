@@ -133,3 +133,9 @@ output [31:0] imm;
 | 1| forward the M-stage write-back value|
 | 2| forward the WB-stage final write-back value|
 | 3| M-stage matches but the result is not ready; stall needed|
+
+
+### CSR
+- Is_CSR: The instruction is CSR but not WFI or MRET.
+- Is_WFI: The instruction is WFI.
+- Is_MRET: The instruction is MRET.
